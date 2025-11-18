@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Blocker</title>
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h3>Website Blocker</h3>
+
+  <!-- Add new site -->
+  <div>
+    <input type="text" id="siteInput" placeholder="example.com">
+    <button id="addBtn">Add</button>
+  </div>
+
+  <!-- Blocked sites list -->
+  <h4>Blocked Sites</h4>
+  <ul id="blockedList">
+    <!-- Filled dynamically by JS -->
+  </ul>
+
+  <!-- Pause Blocking -->
+  <button id="pauseBtn">Pause Blocking</button>
+  <div class="status" id="status">Status: Active</div>
+
+  <!-- Allow Once -->
+  <button id="allowOnceBtn">Allow This Site Once</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
